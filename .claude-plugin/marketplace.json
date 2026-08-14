@@ -1,0 +1,25 @@
+{
+  "name": "makeitlive-skills",
+  "owner": {
+    "name": "makeitlive",
+    "url": "https://makeitlive.app"
+  },
+  "metadata": {
+    "description": "Deploy any project to a live URL from your coding agent.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "makeitlive",
+      "source": "./plugins/makeitlive",
+      "description": "Deploy the current project to a live, verified URL and redeploy it after changes.",
+      "version": "0.1.0",
+      "author": {
+        "name": "makeitlive",
+        "url": "https://makeitlive.app"
+      },
+      "homepage": "https://makeitlive.app",
+      "keywords": ["deploy", "hosting", "devops", "railway", "vibecoding"]
+    }
+  ]
+}

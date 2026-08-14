@@ -1,0 +1,11 @@
+{
+  "name": "makeitlive",
+  "description": "Deploy the current project to a live, verified URL and redeploy it after changes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "makeitlive",
+    "url": "https://makeitlive.app"
+  },
+  "homepage": "https://makeitlive.app",
+  "keywords": ["deploy", "hosting", "devops", "vibecoding"]
+}
